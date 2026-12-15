@@ -17,11 +17,22 @@
 <h1>Create congratulations poster</h1>
 <p>Enter candidate details and export your poster.</p>
 <form id="form">
+<fieldset class="templates">
+<legend>Choose poster template</legend>
+<label>
+<input type="radio" name="template" value="green" checked>
+<img src="assets/background.png" alt="Emerald Green template">Emerald Green</label>
+<label>
+<input type="radio" name="template" value="navy">
+<img src="assets/navy.jpg" alt="Royal Navy template">Royal Navy</label>
+
+
+</fieldset>
 <label>Candidate photo<input id="photo" type="file" accept="image/*">
 </label>
-<label>Usthad name<input id="name" value="name" required maxlength="80">
-</label>    
-<label>Mekhala name<input id="region" value="Mekhala" required maxlength="60">
+<label>Usthad name<input id="name" value="NAME" required maxlength="80">
+</label>
+<label>Mekhala name<input id="region" value="പോത്തൻകോട്" required maxlength="60">
 </label>
 <label>Achievement<select id="rank">
 <option>Distinction</option>
@@ -52,7 +63,7 @@
 <section class="preview">
 <div class="previewhead">
 <b>Live preview</b>
-<small>1169 × 1279 px</small>
+<small id="dimensions">1169 × 1279 px</small>
 </div>
 <canvas id="poster" width="1169" height="1279" aria-label="Congratulations poster preview">
 </canvas>

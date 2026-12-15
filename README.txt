@@ -1,4 +1,5 @@
-MAKSAD Poster Studio
-Extract the ZIP and open index.html in Chrome or Edge. No installation or server needed.
-Upload a JPG/JPG candidate photo, edit name, Mekhala, achievement and message, adjust crop, and download JPG.
-The supplied original header is bundled. All other poster artwork is drawn by JavaScript Canvas. The Malayalam font is loaded from Google Fonts when online; offline rendering depends on installed Malayalam fonts (e.g. Nirmala UI). Check Malayalam text in the preview before exporting. Photos are processed locally, not uploaded to a server.
+MAKSAD Poster Studio — corrected edition
+Extract the ZIP and open index.html in Chrome or Edge. Select Emerald Green or Royal Navy using the thumbnail cards. Upload a candidate photo, enter Usthad name, Mekhala, rank and message, then download JPG. Switching templates retains form values and photo. Both backgrounds and original header are embedded in assets.js for local canvas export; the assets folder contains thumbnail images. Malayalam font loads online or uses installed system fonts offline. Check preview before export. Photos stay in your browser.
+
+
+Two available templates are supported. Open index.html directly; no npm installation is required.
