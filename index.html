@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAKSAD Poster Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<strong>MAKSAD <span> / POSTER STUDIO</span>
+</strong>
+<small>EXAM 2026</small>
+</header>
+<main>
+<section class="editor">
+<h1>Create congratulations poster</h1>
+<p>Enter candidate details and export your poster.</p>
+<form id="form">
+<label>Candidate photo<input id="photo" type="file" accept="image/*">
+</label>
+<label>Usthad name<input id="name" value="name" required maxlength="80">
+</label>    
+<label>Mekhala name<input id="region" value="Mekhala" required maxlength="60">
+</label>
+<label>Achievement<select id="rank">
+<option>Distinction</option>
+<option>First Rank</option>
+<option>Second Rank</option>
+<option>Third Rank</option>
+<option>First Class</option>
+<option>Passed</option>
+<option>Custom</option>
+</select>
+</label>
+<label id="customRow" hidden>Custom achievement<input id="custom" maxlength="60">
+</label>
+<label>Congratulatory message<textarea id="message" rows="4" maxlength="300">അറിവിന്റെ ഔന്നത്യവും അക്ഷീണ പരിശ്രമവും ആത്മവിശ്വാസത്തിന്റെ കരുത്തും കൈമുതലാക്കി,</textarea>
+</label>
+<label>Photo zoom<input id="zoom" type="range" min="1" max="3" step=".05" value="1">
+</label>
+<label>Photo vertical position<input id="position" type="range" min="0" max="100" value="50">
+</label>
+<div class="actions">
+<button type="submit">Download JPG</button>
+<button type="reset" class="secondary">Reset</button>
+</div>
+<p id="status" role="status">
+</p>
+</form>
+</section>
+<section class="preview">
+<div class="previewhead">
+<b>Live preview</b>
+<small>1169 × 1279 px</small>
+</div>
+<canvas id="poster" width="1169" height="1279" aria-label="Congratulations poster preview">
+</canvas>
+</section>
+</main>
+<script src="assets.js">
+</script>
+<script src="script.js">
+</script>
+</body>
+</html>
